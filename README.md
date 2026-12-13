@@ -67,6 +67,16 @@
     <img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=FF69B4" alt="GitHub" />
 </p>
 
+<!-- ========================= CONTRIBUTION SNAKE ========================= --> 
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sofi-bazan/sofi-bazan/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/sofi-bazan/sofi-bazan/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 <br />
 
 <!-- ========================= CONNECT ========================= -->
