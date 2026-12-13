@@ -67,22 +67,7 @@
     <img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=FF69B4" alt="GitHub" />
 </p>
 
-<br />
-
-<!-- ========================= STREAK + ACTIVITY ========================= -->
-<h2 align="center">📈 GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sofi-bazan&background=0D1117&border=EF93C4&ring=FF69B4&fire=FF69B4&currStrNum=F8BBD0&sideNums=F8BBD0&currStrLabel=EF93C4&sideLabels=EF93C4&dates=F8BBD0&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sofi-bazan&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&area_color=EF93C4&hide_border=true&title_color=FF69B4" alt="Activity Graph" />
-</p>
-
-<br />
-
-<!-- ========================= CONTRIBUTION SNAKE ========================= -->
+<!-- ========================= CONTRIBUTION SNAKE ========================= --> 
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
